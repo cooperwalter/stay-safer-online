@@ -4,6 +4,7 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>Six Things That Actually Protect You Online</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%94%92%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -219,12 +220,10 @@
   }
   .do-list li:last-child{border-bottom:none}
   .do-list li::before{
-    content:"";position:absolute;left:4px;top:15px;width:14px;height:14px;
+    content:"\2713";position:absolute;left:4px;top:14px;width:16px;height:16px;
     border:1.5px solid var(--accent);border-radius:3px;
-  }
-  .do-list li::after{
-    content:"";position:absolute;left:8px;top:18px;width:4px;height:7px;
-    border-right:1.5px solid var(--accent);border-bottom:1.5px solid var(--accent);transform:rotate(45deg);
+    display:flex;align-items:center;justify-content:center;
+    color:var(--accent);font-size:12px;font-weight:700;line-height:1;
   }
   .do-list li strong{color:var(--ink);font-weight:600}
 
